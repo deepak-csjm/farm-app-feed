@@ -3,7 +3,7 @@
 // Rules: docs/news-policy.md. A draft item carries `approved: true` (a person read it), and `official: true` (its
 // source is the issuing office) or `confirmations: 2` or more (independent sources that were opened).
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
-import { dirname } from 'node:path';
+import { dirname, join } from 'node:path';
 
 const args = process.argv.slice(2);
 // --auto (founder, 24 Dec 2026, option 3): an item that passes every check below is published without a person's tick; `drop: true` on an item always keeps it out.
@@ -31,6 +31,15 @@ for (const it of draft.items ?? []) {
   const { approved, official, confirmations, note, drop, ...feedItem } = it;
   out.push(feedItem);
 }
+// The owner's own message to farmers, kept beside the draft; shown until its last day.
+let message;
+try {
+  const m = JSON.parse(readFileSync(join(dirname(from), 'message.json'), 'utf8'));
+  if (m.id && m.hi && m.en && DAY.test(m.expires ?? '') && m.expires >= today && !POLITICS.test(`${m.en} ${m.hi}`)) message = { id: m.id, hi: m.hi, en: m.en, expires: m.expires };
+  else if (m.id) console.log('skip message: missing field, past its day or political words');
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
 mkdirSync(dirname(to), { recursive: true });
-writeFileSync(to, JSON.stringify({ updated: draft.checkedAt, items: out }, null, 1));
+writeFileSync(to, JSON.stringify({ updated: draft.checkedAt, message, items: out }, null, 1));
 console.log(`wrote ${out.length} item(s) to ${to}`);

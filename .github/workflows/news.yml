@@ -4,7 +4,7 @@ name: News
 on:
   push:
     branches: [main, 'claude/**']
-    paths: [news/draft.json]
+    paths: [news/draft.json, news/message.json]
   schedule:
     - cron: '45 1,12 * * *' # drops expired items and raises the alarm when the news desk has stopped
   workflow_dispatch:
@@ -32,6 +32,7 @@ jobs:
         run: |
           git fetch --depth 1 origin "$BRANCH"
           git checkout FETCH_HEAD -- news/draft.json
+          git cat-file -e FETCH_HEAD:news/message.json 2>/dev/null && git checkout FETCH_HEAD -- news/message.json || true
       - name: Check and build
         run: |
           node tools/build-news.mjs news/draft.json today.json --auto
@@ -39,7 +40,7 @@ jobs:
       - name: Publish
         run: |
           git config user.name "feed-bot" && git config user.email "feed-bot@users.noreply.github.com"
-          git add today.json news/draft.json
+          git add today.json news
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "Update the news" && git push origin HEAD:main
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null
