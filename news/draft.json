@@ -137,6 +137,82 @@
    "moreEn": "Do not apply a medicine on your own or spray again and again. This is general advice (one report for north India, one quoting the Bihar agriculture department), not issued for Saharanpur. Kisan Call Centre: 1800-180-1551.",
    "source": "Gaon Junction",
    "url": "https://www.gaonjunction.com/khabar-junction/temperature-drops-in-north-risk-crop-diseases-increases-wheat-mustard-and-potatoes-farmers-should-alert"
+  },
+  {
+   "id": "world-cane-philippines-scale-2026-12",
+   "district": "World",
+   "topic": "farming",
+   "crops": [
+    "sugarcane"
+   ],
+   "en": "Philippines: a sap-sucking pest, red-striped soft scale, is reported on sugarcane farms.",
+   "hi": "फिलीपींस: गन्ने के खेतों में रस चूसने वाले कीट (रेड स्ट्राइप्ड सॉफ्ट स्केल) के प्रकोप का समाचार है।",
+   "source": "Tribune (Philippines)",
+   "url": "https://tribune.net.ph/2026/12/12/9531-farmers-hit-by-sugarcane-disease",
+   "official": false,
+   "confirmations": 0,
+   "note": "UNVERIFIED: from a web search summary only; the page did not open (network block). Check the facts and date before publishing.",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "world-cane-india-redrot-2026",
+   "district": "World",
+   "topic": "farming",
+   "crops": [
+    "sugarcane"
+   ],
+   "en": "India: red rot in sugarcane is reported to be limited to small areas now.",
+   "hi": "भारत: गन्ने का लाल सड़न रोग अब कुछ छोटे इलाकों तक सीमित बताया गया है।",
+   "source": "ChiniMandi",
+   "url": "https://chinimandi.com/red-rot-now-confined-to-small-pockets-of-sugarcane-crop-centre-tells-lok-sabha",
+   "official": false,
+   "confirmations": 0,
+   "note": "UNVERIFIED: from a web search summary only; the page did not open (network block). Check the facts and date before publishing."
+  },
+  {
+   "id": "world-cane-up-varieties-2026",
+   "district": "World",
+   "topic": "farming",
+   "crops": [
+    "sugarcane"
+   ],
+   "en": "Uttar Pradesh: new red rot resistant sugarcane varieties are reported. Ask your cane society before planting any new variety.",
+   "hi": "उत्तर प्रदेश: लाल सड़न रोधी नई गन्ना किस्मों का समाचार है। कोई नई किस्म लगाने से पहले गन्ना समिति से पूछें।",
+   "source": "ChiniMandi",
+   "url": "https://www.chinimandi.com/uttar-pradesh-scientists-develop-four-red-rot-resistant-sugarcane-varieties-with-up-to-10-higher-yield/",
+   "official": false,
+   "confirmations": 0,
+   "note": "UNVERIFIED: from a web search summary only; the page did not open (network block). Check the facts and date before publishing."
+  },
+  {
+   "id": "world-cane-louisiana-harvest-2026",
+   "district": "World",
+   "topic": "farming",
+   "crops": [
+    "sugarcane"
+   ],
+   "en": "Louisiana, USA: the sugarcane harvest is reported past the halfway mark.",
+   "hi": "लुइज़ियाना, अमेरिका: गन्ने की कटाई आधे से ज़्यादा होने का समाचार है।",
+   "source": "RFD-TV",
+   "url": "https://www.rfdtv.com/louisiana-sugarcane-harvest-passes-halfway-point",
+   "official": false,
+   "confirmations": 0,
+   "note": "UNVERIFIED: from a web search summary only; the page did not open (network block). Check the facts and date before publishing."
+  },
+  {
+   "id": "world-cane-queensland-season-2026",
+   "district": "World",
+   "topic": "farming",
+   "crops": [
+    "sugarcane"
+   ],
+   "en": "Queensland, Australia: the cane season is reported ending with mixed results, with wet weather losses for some.",
+   "hi": "क्वींसलैंड, ऑस्ट्रेलिया: गन्ना सीज़न मिले-जुले नतीजों के साथ खत्म होने का समाचार है, कुछ को बारिश से नुकसान हुआ।",
+   "source": "Queensland Country Life",
+   "url": "https://www.queenslandcountrylife.com.au/story/9400346/queenslands-2026-sugarcane-season-brings-mixed-fortunes/",
+   "official": false,
+   "confirmations": 0,
+   "note": "UNVERIFIED: from a web search summary only; the page did not open (network block). Check the facts and date before publishing."
   }
  ]
 }
