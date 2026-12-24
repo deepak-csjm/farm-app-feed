@@ -1,0 +1,50 @@
+{
+ "items": [
+  {
+   "id": "pmfby-rabi-2026-27",
+   "district": "Saharanpur",
+   "date": "2026-12-24",
+   "topic": "scheme",
+   "crops": [
+    "wheat",
+    "mustard",
+    "potato"
+   ],
+   "deadline": "2026-12-31",
+   "en": "Crop insurance (PMFBY) for rabi crops: the last date reported for Uttar Pradesh is 31 December 2026. Some reports say 15 January 2027. Ask your bank or the nearest CSC before the earlier date.",
+   "hi": "फसल बीमा (PMFBY) रबी फसलों के लिए: उत्तर प्रदेश की रिपोर्ट की गई अंतिम तारीख 31 दिसंबर 2026 है। कुछ रिपोर्टें 15 जनवरी 2027 बताती हैं। पहली तारीख से पहले अपने बैंक या नज़दीकी CSC से पूछ लें।",
+   "source": "Kisan Samachar",
+   "url": "https://kisansamachar.com/en/khabar/cal-pmfby-rabi-2026-27-up"
+  },
+  {
+   "id": "coldwave-care-2026-12",
+   "district": "Saharanpur",
+   "date": "2026-12-15",
+   "topic": "weather",
+   "crops": [
+    "wheat",
+    "potato",
+    "mustard"
+   ],
+   "expires": "2027-01-15",
+   "en": "Cold wave in Saharanpur district: the agriculture department advises weeding and hoeing standing crops, irrigating when the soil needs it, and checking rabi crops for pests and disease. The district office also lists light surface or sprinkler irrigation to reduce frost damage. Ask the district agriculture office before any frost spray.",
+   "hi": "सहारनपुर में शीतलहर: कृषि विभाग खड़ी फसलों की निराई-गुड़ाई, ज़रूरत पर सिंचाई और रबी फसलों में कीट-रोग की जाँच की सलाह देता है। पाले से नुकसान घटाने के लिए जिला कार्यालय हल्की सतही या फव्वारा सिंचाई भी बताता है। पाले पर कोई छिड़काव करने से पहले जिला कृषि कार्यालय से पूछें।",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/uttar-pradesh/saharanpur/cold-wave-conditions-prevailed-morning-and-evening-slight-relief-during-the-day-due-to-sunshine-saharanpur-news-c-30-1-sha1026-189862-2026-12-15"
+  },
+  {
+   "id": "mustard-white-rust-shamli-2026-12",
+   "district": "Shamli",
+   "date": "2026-12-23",
+   "topic": "farming",
+   "crops": [
+    "mustard"
+   ],
+   "expires": "2027-01-31",
+   "en": "Mustard: watch for white rust in the cold and fog. First white spots on the lower leaves, later raised white blisters under the leaf. Check your field often. Do not spray before the disease is confirmed; if it is, use only what your KVK or agriculture office recommends, at the dose they tell you.",
+   "hi": "सरसों: ठंड और कोहरे में सफेद रतुआ का ध्यान रखें। पहले निचली पत्तियों पर सफेद धब्बे, बाद में पत्ती के नीचे उभरे सफेद फफोले दिखते हैं। खेत की बार-बार जाँच करें। रोग पक्का होने से पहले छिड़काव न करें; पक्का हो तो वही दवा और उतनी मात्रा डालें जो KVK या कृषि कार्यालय बताए।",
+   "source": "Amar Ujala",
+   "url": "https://www.amarujala.com/uttar-pradesh/shamli/risk-of-white-rust-in-mustard-crop-shamli-news-c-26-1-sal1002-181006-2026-12-23"
+  }
+ ]
+}
