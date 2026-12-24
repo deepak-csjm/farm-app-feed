@@ -1,0 +1,55 @@
+# Publishes the news list. The news desk (a Claude cloud scheduled task, instructions in NEWS.md) pushes only
+# news/draft.json, to main or to a claude/ branch; the checks and this file are always taken from main.
+name: News
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths: [news/draft.json]
+  schedule:
+    - cron: '45 1,12 * * *' # drops expired items and raises the alarm when the news desk has stopped
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+concurrency:
+  group: news
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Take only the draft from a news desk branch
+        if: github.ref_name != 'main'
+        run: |
+          git fetch --depth 1 origin "$BRANCH"
+          git checkout FETCH_HEAD -- news/draft.json
+      - name: Check and build
+        run: |
+          node tools/build-news.mjs news/draft.json today.json --auto
+          node -e "if (!require('./today.json').items.length) { console.error('no item passed; the old list stays'); process.exit(1) }"
+      - name: Publish
+        run: |
+          git config user.name "feed-bot" && git config user.email "feed-bot@users.noreply.github.com"
+          git add today.json news/draft.json
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -m "Update the news" && git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null
+      - name: Alarm when the news has not been checked for a day
+        if: always()
+        run: |
+          OLD=$(node -e "const t=Date.parse(require('./news/draft.json').checkedAt||0); console.log(Date.now()-t > 26*3600e3 ? 'yes' : 'no')")
+          OPEN=$(gh issue list --state open --search 'News has stopped updating in:title' --json number --jq '.[0].number // empty')
+          if [ "$OLD" = yes ] && [ -z "$OPEN" ]; then
+            gh issue create --title "News has stopped updating" --body "The news desk has not checked for more than a day. See https://claude.ai/code/routines"
+          elif [ "$OLD" = no ] && [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --comment "The news desk is checking again."
+          fi

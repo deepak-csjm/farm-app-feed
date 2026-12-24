@@ -1,0 +1,29 @@
+{
+ "note": "Feeds the news desk may READ to find candidates (docs/news-policy.md). Never copy their text into the app: write our own words, check a second source, founder approves. 'status' says what was opened and when.",
+ "feeds": [
+  {
+   "name": "Amar Ujala, Saharanpur",
+   "url": "https://www.amarujala.com/rss/saharanpur.xml",
+   "lang": "hi",
+   "status": "opened 24 Dec 2026: valid RSS 2.0, 40 items, newest same day, no usage notice in the feed; site terms page not read yet"
+  },
+  {
+   "name": "Amar Ujala, Shamli",
+   "url": "https://www.amarujala.com/rss/shamli.xml",
+   "lang": "hi",
+   "status": "opened 24 Dec 2026: HTTP 200, XML (items not read)"
+  },
+  {
+   "name": "Amar Ujala, Uttar Pradesh",
+   "url": "https://www.amarujala.com/rss/uttar-pradesh.xml",
+   "lang": "hi",
+   "status": "listed on amarujala.com/rss (opened 24 Dec 2026); feed itself not opened"
+  },
+  {
+   "name": "The Hindu, Agri-Business",
+   "url": "https://www.thehindu.com/business/agri-business/feeder/default.rss",
+   "lang": "en",
+   "status": "listed by a feed directory; not opened by us yet"
+  }
+ ]
+}
