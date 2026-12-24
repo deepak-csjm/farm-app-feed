@@ -32,7 +32,7 @@
    "source": "Kisan Samachar",
    "url": "https://kisansamachar.com/en/khabar/cal-pmfby-rabi-2026-27-up",
    "moreEn": "The 31 December date comes from secondary pages; the official pages did not open for us, and some reports of 16-17 December say 15 January 2027 without clearly naming Uttar Pradesh. Treat 31 December as the safe last date. If you have a crop loan and do not want the insurance, one report says to tell your bank in writing before the last date. You can check the date on pmfby.gov.in in the premium calculator, or ask your bank, CSC or the district agriculture office.",
-   "moreHi": "31 दिसंबर की तारीख दूसरे स्तर के पन्नों से है; सरकारी पन्ने हमसे नहीं खुले, और 16-17 दिसंबर की कुछ ख़बरें 15 जनवरी 2027 बताती हैं पर उनमें उत्तर प्रदेश साफ़ नहीं लिखा। 31 दिसंबर को ही पक्की आख़िरी तारीख मानें। अगर आप पर फसल ऋण है और बीमा नहीं चाहते, तो एक ख़बर के अनुसार आख़िरी तारीख से पहले बैंक को लिखकर बताएँ। तारीख pmfby.gov.in के प्रीमियम कैलकुलेटर में देखें, या बैंक, CSC या ज़िला कृषि कार्यालय से पूछें।"
+   "moreHi": "31 दिसंबर की तारीख दूसरे स्तर के पन्नों से है; सरकारी पन्ने हमसे नहीं खुले, और 16-17 दिसंबर की कुछ समाचार 15 जनवरी 2027 बताते हैं पर उनमें उत्तर प्रदेश साफ़ नहीं लिखा। 31 दिसंबर को ही पक्की आख़िरी तारीख मानें। अगर आप पर फसल ऋण है और बीमा नहीं चाहते, तो एक समाचार के अनुसार आख़िरी तारीख से पहले बैंक को लिखकर बताएँ। तारीख pmfby.gov.in के प्रीमियम कैलकुलेटर में देखें, या बैंक, CSC या ज़िला कृषि कार्यालय से पूछें।"
   },
   {
    "id": "coldwave-care-2026-12",
@@ -72,6 +72,7 @@
   },
   {
    "id": "imd-saharanpur-2026-12-24",
+   "urgent": true,
    "district": "Saharanpur",
    "date": "2026-12-24",
    "topic": "weather",
@@ -89,6 +90,21 @@
    "lang": "hi",
    "moreEn": "Days: no rain on 25 and 26 December in the table, then about 4 mm on 27 and 5 mm on 28 and 29 December. Wind 5 to 15 km an hour. The longer outlook for 1 to 7 January is colder than normal days and nights. Keep checking vegetables for insects, mites and diseases and remove weeds.",
    "moreHi": "दिनवार: तालिका में 25 और 26 दिसंबर को बारिश नहीं, फिर 27 को लगभग 4 मिमी और 28 व 29 को 5 मिमी। हवा 5 से 15 किमी प्रति घंटा। 1 से 7 जनवरी के लिए अनुमान है कि दिन और रात सामान्य से ठंडे रहेंगे। सब्ज़ियों में कीट, माइट और रोग देखते रहें और खरपतवार निकालें।"
+  },
+  {
+   "id": "fog-west-up-2026-12-24",
+   "district": "Saharanpur",
+   "date": "2026-12-24",
+   "urgent": true,
+   "topic": "weather",
+   "expires": "2026-12-25",
+   "lang": "en",
+   "hi": "पश्चिमी उत्तर प्रदेश में 24 और 25 दिसंबर को बहुत घने कोहरे की चेतावनी (मौसम विभाग, दो समाचार में)। सड़क पर गन्ना ढोते समय धीरे चलें और बत्ती जलाएँ।",
+   "en": "Very dense fog warned for west Uttar Pradesh on 24 and 25 December (weather department, as reported in two places). Go slowly and use lights when hauling cane on roads.",
+   "moreHi": "यह चेतावनी पूरे पश्चिमी उत्तर प्रदेश के लिए है, केवल सहारनपुर के लिए अलग से नहीं। उन्हीं समाचार के अनुसार 26 से 29 दिसंबर के बीच कहीं-कहीं बारिश भी हो सकती है।",
+   "moreEn": "The warning is for all of west Uttar Pradesh, not Saharanpur alone. The same reports say scattered rain is possible from 26 to 29 December.",
+   "source": "The Week (IMD)",
+   "url": "https://www.theweek.in/news/india/2026/12/24/imd-fog-warning-no-relief-for-northeast-delhi-ncr-himachal-cold-day.html"
   }
  ]
 }
