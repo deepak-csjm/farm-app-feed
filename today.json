@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "id": "sap-2026-27",
+   "district": "Saharanpur",
+   "date": "2026-12-03",
+   "topic": "cane",
+   "crops": [
+    "sugarcane"
+   ],
+   "en": "UP cane price for the 2026-27 season: early varieties Rs 450, general Rs 430, rejected varieties Rs 380 per quintal. Ask your cane society for the rate that applies to your variety.",
+   "hi": "यूपी में 2026-27 सत्र का गन्ना मूल्य: अगेती किस्म ₹450, सामान्य ₹430, अस्वीकृत किस्म ₹380 प्रति क्विंटल। आपकी किस्म पर कौन सा भाव लगेगा, यह गन्ना समिति से पूछें।",
+   "source": "Rural Voice",
+   "url": "https://eng.ruralvoice.in/state/yogi-government-raises-up-sugarcane-prices-by-up-to-rs.-50-per-quintal-ahead-of-2027-assembly-elections.html",
+   "moreEn": "Before this, the rates were Rs 400 for early, Rs 390 for general and Rs 355 for rejected varieties, so the rise is Rs 50, Rs 40 and Rs 25 per quintal. The new rates were announced on 3 December 2026. The state order itself has not been opened by us, so check the rate on your cane slip and ask your cane society which group your variety is in.",
+   "moreHi": "इससे पहले भाव अगेती किस्म का ₹400, सामान्य का ₹390 और अस्वीकृत का ₹355 था, यानी ₹50, ₹40 और ₹25 प्रति क्विंटल की बढ़ोतरी। नए भाव 3 दिसंबर 2026 को घोषित हुए। राज्य का आदेश हमने खुद नहीं देखा है, इसलिए अपनी पर्ची पर भाव जाँचें और गन्ना समिति से पूछें कि आपकी किस्म किस वर्ग में है।"
+  },
+  {
    "id": "pmfby-rabi-2026-27",
    "district": "Saharanpur",
    "date": "2026-12-24",
@@ -11,10 +26,13 @@
     "potato"
    ],
    "deadline": "2026-12-31",
+   "expires": "2027-01-16",
    "en": "Crop insurance (PMFBY) for rabi crops: the last date reported for Uttar Pradesh is 31 December 2026. Some reports say 15 January 2027. Ask your bank or the nearest CSC before the earlier date.",
    "hi": "फसल बीमा (PMFBY) रबी फसलों के लिए: उत्तर प्रदेश की रिपोर्ट की गई अंतिम तारीख 31 दिसंबर 2026 है। कुछ रिपोर्टें 15 जनवरी 2027 बताती हैं। पहली तारीख से पहले अपने बैंक या नज़दीकी CSC से पूछ लें।",
    "source": "Kisan Samachar",
-   "url": "https://kisansamachar.com/en/khabar/cal-pmfby-rabi-2026-27-up"
+   "url": "https://kisansamachar.com/en/khabar/cal-pmfby-rabi-2026-27-up",
+   "moreEn": "The 31 December date comes from secondary pages; the official pages did not open for us, and some reports of 16-17 December say 15 January 2027 without clearly naming Uttar Pradesh. Treat 31 December as the safe last date. If you have a crop loan and do not want the insurance, one report says to tell your bank in writing before the last date. You can check the date on pmfby.gov.in in the premium calculator, or ask your bank, CSC or the district agriculture office.",
+   "moreHi": "31 दिसंबर की तारीख दूसरे स्तर के पन्नों से है; सरकारी पन्ने हमसे नहीं खुले, और 16-17 दिसंबर की कुछ ख़बरें 15 जनवरी 2027 बताती हैं पर उनमें उत्तर प्रदेश साफ़ नहीं लिखा। 31 दिसंबर को ही पक्की आख़िरी तारीख मानें। अगर आप पर फसल ऋण है और बीमा नहीं चाहते, तो एक ख़बर के अनुसार आख़िरी तारीख से पहले बैंक को लिखकर बताएँ। तारीख pmfby.gov.in के प्रीमियम कैलकुलेटर में देखें, या बैंक, CSC या ज़िला कृषि कार्यालय से पूछें।"
   },
   {
    "id": "coldwave-care-2026-12",
@@ -30,7 +48,10 @@
    "en": "Cold wave in Saharanpur district: the agriculture department advises weeding and hoeing standing crops, irrigating when the soil needs it, and checking rabi crops for pests and disease. The district office also lists light surface or sprinkler irrigation to reduce frost damage. Ask the district agriculture office before any frost spray.",
    "hi": "सहारनपुर में शीतलहर: कृषि विभाग खड़ी फसलों की निराई-गुड़ाई, ज़रूरत पर सिंचाई और रबी फसलों में कीट-रोग की जाँच की सलाह देता है। पाले से नुकसान घटाने के लिए जिला कार्यालय हल्की सतही या फव्वारा सिंचाई भी बताता है। पाले पर कोई छिड़काव करने से पहले जिला कृषि कार्यालय से पूछें।",
    "source": "Amar Ujala",
-   "url": "https://www.amarujala.com/uttar-pradesh/saharanpur/cold-wave-conditions-prevailed-morning-and-evening-slight-relief-during-the-day-due-to-sunshine-saharanpur-news-c-30-1-sha1026-189862-2026-12-15"
+   "url": "https://www.amarujala.com/uttar-pradesh/saharanpur/cold-wave-conditions-prevailed-morning-and-evening-slight-relief-during-the-day-due-to-sunshine-saharanpur-news-c-30-1-sha1026-189862-2026-12-15",
+   "lang": "hi",
+   "moreEn": "For standing rabi crops: weed and hoe, irrigate when the crop needs it, and keep checking for pests and diseases. For animals: do not tie them in the open at night, protect the shed from cold wind, spread dry straw on the floor, give nutritious fodder and clean water, and take extra care of newborn animals and poultry.",
+   "moreHi": "खड़ी रबी फसलों के लिए: निराई-गुड़ाई करें, ज़रूरत के अनुसार सिंचाई करें, और कीट व रोग की जाँच करते रहें। पशुओं के लिए: रात में उन्हें खुले में न बाँधें, पशुशाला को ठंडी हवा से बचाएँ, फ़र्श पर सूखी पराली या पुआल बिछाएँ, पौष्टिक चारा और साफ़ पानी दें, और नवजात पशुओं व मुर्गियों का ख़ास ध्यान रखें।"
   },
   {
    "id": "mustard-white-rust-shamli-2026-12",
@@ -44,7 +65,30 @@
    "en": "Mustard: watch for white rust in the cold and fog. First white spots on the lower leaves, later raised white blisters under the leaf. Check your field often. Do not spray before the disease is confirmed; if it is, use only what your KVK or agriculture office recommends, at the dose they tell you.",
    "hi": "सरसों: ठंड और कोहरे में सफेद रतुआ का ध्यान रखें। पहले निचली पत्तियों पर सफेद धब्बे, बाद में पत्ती के नीचे उभरे सफेद फफोले दिखते हैं। खेत की बार-बार जाँच करें। रोग पक्का होने से पहले छिड़काव न करें; पक्का हो तो वही दवा और उतनी मात्रा डालें जो KVK या कृषि कार्यालय बताए।",
    "source": "Amar Ujala",
-   "url": "https://www.amarujala.com/uttar-pradesh/shamli/risk-of-white-rust-in-mustard-crop-shamli-news-c-26-1-sal1002-181006-2026-12-23"
+   "url": "https://www.amarujala.com/uttar-pradesh/shamli/risk-of-white-rust-in-mustard-crop-shamli-news-c-26-1-sal1002-181006-2026-12-23",
+   "lang": "hi",
+   "moreEn": "Signs: white spots first on the lower leaves, then raised white blisters under the leaves. Later the stem and flower parts can be affected and the top of the plant can twist, which cuts flowering and pods. Look at your crop often and check as soon as you see early signs. Do not spray before the disease is identified. Once it is confirmed, use only what the KVK or an agriculture expert advises.",
+   "moreHi": "पहचान: पहले निचली पत्तियों पर सफ़ेद धब्बे, फिर पत्ती के नीचे उभरे हुए सफ़ेद फफोले। बाद में तना और फूल वाले हिस्से भी प्रभावित हो सकते हैं और पौधे का ऊपरी भाग मुड़ सकता है, जिससे फूल और फली कम बनती हैं। फसल को बार-बार देखें और शुरुआती लक्षण दिखते ही जाँच करें। रोग पहचाने बिना छिड़काव न करें। पक्का होने पर वही दवा डालें जो KVK या कृषि विशेषज्ञ बताएँ।"
+  },
+  {
+   "id": "imd-saharanpur-2026-12-24",
+   "district": "Saharanpur",
+   "date": "2026-12-24",
+   "topic": "weather",
+   "crops": [
+    "wheat",
+    "mustard",
+    "sugarcane",
+    "potato"
+   ],
+   "en": "Saharanpur weather warning (IMD, issued 24 Dec): light rain with thunderstorms is possible from 26 to 28 December. Avoid working in open fields during thunder and lightning, and avoid spraying pesticides or fertilizer when it is rainy or windy. Highs 21 to 26°C, lows 10 to 15°C.",
+   "hi": "सहारनपुर के लिए मौसम चेतावनी (IMD, 24 दिसंबर): 26 से 28 दिसंबर के बीच बादल गरजने के साथ हल्की बारिश की संभावना है। बादल गरजने और बिजली चमकने के समय खुले खेत में काम न करें, और बारिश या तेज़ हवा में कीटनाशक या खाद का छिड़काव न करें। तापमान: ज़्यादा से ज़्यादा 21 से 26°C, कम से कम 10 से 15°C।",
+   "source": "IMD Gramin Krishi Mausam Sewa (SVPUAT, Meerut)",
+   "url": "https://imdagrimet.gov.in/Services/DistrictBulletin.php?state=Uttar+Pradesh&district=Saharanpur&language=English",
+   "expires": "2026-12-29",
+   "lang": "en",
+   "moreEn": "Days: no rain on 25 and 26 December in the table, then about 4 mm on 27 and 5 mm on 28 and 29 December. Wind 5 to 15 km an hour. The longer outlook for 1 to 7 January is colder than normal days and nights. Keep checking vegetables for insects, mites and diseases and remove weeds.",
+   "moreHi": "दिनवार: तालिका में 25 और 26 दिसंबर को बारिश नहीं, फिर 27 को लगभग 4 मिमी और 28 व 29 को 5 मिमी। हवा 5 से 15 किमी प्रति घंटा। 1 से 7 जनवरी के लिए अनुमान है कि दिन और रात सामान्य से ठंडे रहेंगे। सब्ज़ियों में कीट, माइट और रोग देखते रहें और खरपतवार निकालें।"
   }
  ]
 }
