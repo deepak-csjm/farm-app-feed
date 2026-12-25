@@ -1,6 +1,61 @@
 {
- "updatedAt": "2026-12-22T10:19:51.174Z",
+ "updatedAt": "2026-12-25T11:40:25.057Z",
  "videos": [
+  {
+   "id": "WRbRx5g4wWE",
+   "title": "गन्ना किसानों के लिए नई मशीन 🔥 Shakti Kisan Trash Cutter #farming #mykisandost",
+   "channel": "My Kisan Dost",
+   "channelId": "UClD4pMkQW_YMxrAZ1PoFibQ",
+   "published": "2026-12-25T11:01:03+00:00",
+   "crops": [
+    "sugarcane"
+   ],
+   "official": false
+  },
+  {
+   "id": "GRjuDu9nfaY",
+   "title": "Mandi Khabar: किन राज्यों में रही गेहूं की आवक.. भाव का रहा कैसा हाल? | DD Kisan",
+   "channel": "DD Kisan",
+   "channelId": "UCnDfmcUyhgJp6xC1LmBLfUg",
+   "published": "2026-12-24T15:43:12+00:00",
+   "crops": [
+    "wheat"
+   ],
+   "official": true
+  },
+  {
+   "id": "vFaHuEHtpwQ",
+   "title": "Sach ke Sath: गन्ने की खेती- मीठा मुनाफा, किसानों की समृद्धि | DD Kisan | 24/12/2026",
+   "channel": "DD Kisan",
+   "channelId": "UCnDfmcUyhgJp6xC1LmBLfUg",
+   "published": "2026-12-24T13:57:43+00:00",
+   "crops": [
+    "sugarcane"
+   ],
+   "official": true
+  },
+  {
+   "id": "pOBOhG0Ceng",
+   "title": "पॉप्लर नर्सरी प्लांटिंग का सही समय क्या है | Poplar nursery plantation ka sahi samay kya hai ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-12-23T09:51:56+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "tL60qJ8uR08",
+   "title": "पॉपुलर पेड़ों को जल्दी तैयार कैसे करें किस वैरायटी की ग्रोथ ज्यादा है शोभित चिकारा#",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-23T02:12:06+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
   {
    "id": "1xW2rrHR6Jw",
    "title": "गेहूँ, चावल और मक्के के उत्पादन में भारत ने बनाए नए रिकॉर्ड!",
@@ -15,7 +70,7 @@
   },
   {
    "id": "12JTLKttn2Q",
-   "title": "WATCH | रंगीन शिमला मिर्च की खेती में कितना मुनाफा और कितनी मांग? |  Aadhunik Kheti",
+   "title": "WATCH | रंगीन शिमला मिर्च की खेती में कितना मुनाफा और कितनी मांग? | Aadhunik Kheti",
    "channel": "DD Kisan",
    "channelId": "UCnDfmcUyhgJp6xC1LmBLfUg",
    "published": "2026-12-22T09:21:11+00:00",
@@ -23,6 +78,50 @@
     "vegetables"
    ],
    "official": true
+  },
+  {
+   "id": "XlgsLMeK1ng",
+   "title": "पॉपुलर पेड़ों की खेती किस तरह करें जिससे ज्यादा प्रॉफिट हो# poplar kheti #kisan #viral# poplar kheti",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-22T02:39:01+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "o-U5J0Ik38s",
+   "title": "पॉपुलर खेती 35 से साल करते हैं दिल्ली से किसान भाई आज अपने फार्म # Poplar farming # viral # poplar",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-21T16:22:31+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "DeHyK5JEUno",
+   "title": "पॉपुलर फार्मिंग देखने आए जिला बरेली से किसान भाई#",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-21T16:13:26+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "zQ_k6T0LMH8",
+   "title": "पोपलर को उचित दूरी पर लगाने का हुआ फायदा | पेड़ 3 साल में तैयार",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-12-21T15:58:47+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
   },
   {
    "id": "-wGKZxL8yYc",
@@ -36,8 +135,19 @@
    "official": true
   },
   {
+   "id": "hRQz-GPq4j0",
+   "title": "पॉपुलर की कलम से पेड़ तैयार करो 4 साल में | Poplar ki kalam se ped tayar karo",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-12-20T14:33:09+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "ToUJQ1W57-w",
-   "title": "Vichar Vimarsh: सरसों की खेती“  – कम लागत, बेहतर आमदनी” | DD Kisan | 19/12/2026",
+   "title": "Vichar Vimarsh: सरसों की खेती“ – कम लागत, बेहतर आमदनी” | DD Kisan | 19/12/2026",
    "channel": "DD Kisan",
    "channelId": "UCnDfmcUyhgJp6xC1LmBLfUg",
    "published": "2026-12-19T15:33:09+00:00",
@@ -80,6 +190,51 @@
    "official": true
   },
   {
+   "id": "toY9fng3K3A",
+   "title": "पापुलर खेती कैसे करें किन-किन बातों का ख्याल रखें सन 2027 में किसान भाई और रिपीट कस्टमर",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-17T13:41:16+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "Y0VvS66BZX4",
+   "title": "पॉपुलर पेड़ बिना गन्ना के भी अच्छी ग्रोथ कर सकते हैं किसान भाई ने कर दिखाया पंजाब के अंदर रिकॉर्ड",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-16T14:24:17+00:00",
+   "crops": [
+    "sugarcane",
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "eD5KW3j68ng",
+   "title": "पॉपुलर खेती पंजाब में शौकिन किसान visit करने गए जिला fazilka में",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-16T10:03:11+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "MaYU4mY0Zt4",
+   "title": "पॉपुलर फार्मिंग करना चाहते हैं मुरादाबाद और बिजनौर से किसान भाई आए अपने फॉर्म# poplar kheti #kisan #",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-15T15:17:44+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "vlKeA1WjyGE",
    "title": "परवल की फसल होगी बर्बाद! ठंड से बचाने का ये तरीका अपनाएं #FarmingTips #ParwalKiKheti #SmartKisan",
    "channel": "Smart Kisan",
@@ -87,6 +242,72 @@
    "published": "2026-12-15T06:13:44+00:00",
    "crops": [
     "vegetables"
+   ],
+   "official": false
+  },
+  {
+   "id": "xCG75HS6Ymw",
+   "title": "पॉपुलर के खेती से ज्यादा रिजल्ट किस तरह मिलेंगे बताएं किसान भाई ने पंजाब में",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-15T01:49:05+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "PFV9xViaU7M",
+   "title": "पापुलर खेती पंजाब जिला फाजिल्का बहुत ही शौकीन किसान",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-14T15:27:55+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "OplkWRzfuSo",
+   "title": "पापुलर खेती पंजाब जिला फाजिल्का visit करने आए किसान भाई के फार्म पर",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-14T13:11:25+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "zYYiV3KzvNY",
+   "title": "राजस्थान में समरजीत ढिल्लों भाई के फार्म पर जिला हनुमानगढ़ में करते हैं पॉपुलर और खजूर की बड़े लेवल",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-13T13:36:01+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "bWdFA97emjk",
+   "title": "पॉपुलर खेती पंजाब में जिला Fazilka किसान भाइयों के visit पॉपुलर के शानदार ग्रोथ # poplar kheti",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-12T11:46:37+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "pIwY6P1rg78",
+   "title": "पापुलर खेती राजस्थान जिला हनुमानगढ़ के बड़े किसान समरजीत ढिल्लों भाई के फार्म पर राजस्थान में",
+   "channel": "Mohit Tomar Poplar Kisan",
+   "channelId": "UCtDext5v6be5ED7Fdq5vSkQ",
+   "published": "2026-12-12T05:49:15+00:00",
+   "crops": [
+    "poplar"
    ],
    "official": false
   },
@@ -147,7 +368,7 @@
   },
   {
    "id": "o8qxBIoJdhU",
-   "title": "Capsicum की खेती में कौन मारेगा बाजी? Indra या Asha F1?  #capsicum #farming #farmlife #kisan",
+   "title": "Capsicum की खेती में कौन मारेगा बाजी? Indra या Asha F1? #capsicum #farming #farmlife #kisan",
    "channel": "Smart Kisan",
    "channelId": "UC1bKAaUwIjSiQE7h5sevf1w",
    "published": "2026-12-03T00:35:26+00:00",
@@ -179,6 +400,41 @@
    "official": false
   },
   {
+   "id": "uvrFgLc7sE0",
+   "title": "किसान पॉप्लर की फसल में गेहूं के साथ गन्ना कैसे लें | Poplar mein ganna aur gehun ek sath kaise lein",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-11-29T06:36:11+00:00",
+   "crops": [
+    "sugarcane",
+    "wheat",
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "GjiOwUlbQas",
+   "title": "पॉपुलर के पेड़ों में चूना: 3 मुख्य वैज्ञानिक कारण | Lime on poplar trees 3 scientific reasons",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-11-29T04:04:55+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "qOjr-Bwr7j0",
+   "title": "पोपलर के पेड़ लेने के लिए संपर्क करे।",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-11-27T06:08:24+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "L4VSFuswXA0",
    "title": "GW 513 गेहूं की नई किस्म 🌾 | पैदावार और खासियत जानिए! #Shorts",
    "channel": "My Kisan Dost",
@@ -191,12 +447,45 @@
   },
   {
    "id": "wPNU6gf0lAc",
-   "title": "GW 513 गेहूं की नई किस्म की पूरी जानकारी | पैदावार, दाने की क्वालिटी और खासियत |  Wheat Variety",
+   "title": "GW 513 गेहूं की नई किस्म की पूरी जानकारी | पैदावार, दाने की क्वालिटी और खासियत | Wheat Variety",
    "channel": "My Kisan Dost",
    "channelId": "UClD4pMkQW_YMxrAZ1PoFibQ",
    "published": "2026-11-22T05:45:56+00:00",
    "crops": [
     "wheat"
+   ],
+   "official": false
+  },
+  {
+   "id": "Mbgi7IhlzQo",
+   "title": "किसान पॉप्लर की खेती में दूरी 14X7 रखें तो कितना मुनाफा | Poplar ki kheti mein kya duri rakhe kisan",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-11-21T09:47:36+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "qHaMgwTteJY",
+   "title": "110 variety poplar cuttings book now | 110 वैरायटी पॉपुलर कटिंग्स खरीदें फ्री डिलीवरी",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-11-15T12:01:13+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "7ll5d_IanPg",
+   "title": "किसान को अपनी पॉप्लर की फसल मंडी में बेचनी चाहिए या लोकल ठेकेदार को | Poplar ki fasal kaha bechein |",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-11-11T04:36:57+00:00",
+   "crops": [
+    "poplar"
    ],
    "official": false
   },
@@ -278,6 +567,18 @@
    "official": true
   },
   {
+   "id": "WaA5f2P0wfo",
+   "title": "पॉपुलर के 1 साल 9 महीने के पेड़ और अच्छी ग्रोथ | पॉपुलर में गेहूं की जल्दी बिजाई करने का फायदा",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-11-02T11:01:01+00:00",
+   "crops": [
+    "wheat",
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "t6TGcbN76Sc",
    "title": "धान काटने वाली मशीन | Power Weeder Reaper | Multi Crop Reaper Machine I Dhan katne wali machine",
    "channel": "Smart Kisan",
@@ -301,6 +602,17 @@
    "official": false
   },
   {
+   "id": "Esb1kvn0HPA",
+   "title": "पॉप्लर की खेती के साथ पहले साल में ही दो फसलें कैसे लें | Poplar ki kheti mein intercropping ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-10-25T16:34:33+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "vi0YfO1nVcw",
    "title": "गेहूं की बुवाई से पहले देखो -",
    "channel": "Hello Kisaan",
@@ -308,6 +620,17 @@
    "published": "2026-10-19T13:08:14+00:00",
    "crops": [
     "wheat"
+   ],
+   "official": false
+  },
+  {
+   "id": "qq_Dxxq7rBs",
+   "title": "Poplar Sale Book Now",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-10-18T06:26:36+00:00",
+   "crops": [
+    "poplar"
    ],
    "official": false
   },
@@ -323,6 +646,193 @@
    "official": false
   },
   {
+   "id": "44FUqFAYCiU",
+   "title": "18 महीने के पेड़ और रेतीली जमीन | ग्रोथ देखने लायक || पोपलर की ये वैरायटी लगाए",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-09-27T10:20:43+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "Y8FkLZpjPlk",
+   "title": "Grow Hybrid Poplar Harvest in 3.5 years | पॉपुलर पेड़ तेजी से कैसे उगाएं",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-27T04:49:33+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "qEsijREY6sk",
+   "title": "Grow Poplar from cuttings #poplar",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-19T10:34:56+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "oIqEKWxvsJ0",
+   "title": "Poplar cuttings water timings & quantity #poplar",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-11T09:57:46+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "dX-lykJ6PsQ",
+   "title": "Poplar tree insect name sundi #insects #poplar",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-08T09:40:26+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "66ekY2DmkZ4",
+   "title": "Hybrid Poplar Cuttings Booking Now #poplar #agriculture #farming",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-06T10:22:23+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "6T5AnSPEM9g",
+   "title": "6 Inch Poplar Cuttings Distance & 1 year plants distance",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-06T10:05:06+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "KZlE5Da9unc",
+   "title": "Poplar cuttings planting method and months | पॉपुलर कटिंग्स कैसे लगाएं कौन से महीने लगाएं",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-06T06:26:01+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "mUMce-wPOxo",
+   "title": "पोपलर के 2 साल 7 महीने के पेड़ की तगड़ी ग्रोथ",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-09-04T12:35:08+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "3qHWGSrsLWc",
+   "title": "Poplar Cuttings Distance #poplar #agriculture",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-04T11:00:37+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "iWWAbBpaBSg",
+   "title": "Hybrid Poplar Cuttings Booking Opens PAN India #poplar #cuttings #shorts #treeplantation",
+   "channel": "Trending Nature",
+   "channelId": "UCD8avPdSElO7mpCkMGWLw1w",
+   "published": "2026-09-03T10:46:17+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "FibFYdjSbNA",
+   "title": "पॉप्लर की खेती के लिए असली नर्सरी का चयन कैसे करें",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-09-03T06:32:45+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "iwtwKkPkP3c",
+   "title": "पॉप्लर की खेती के लिए किसान असली नर्सरी का चयन कैसे करें | Poplar ki kheti ke liye asli nursery ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-09-02T12:43:11+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "ESQ9st5w4xA",
+   "title": "पोपलर के 110 किस्म के पेड़ की बढ़िया ग्रोथ #farming #farming #gannajugaad #nature #farmerincome",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-29T08:37:11+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "HkkTXUKo8og",
+   "title": "13*10 की दूरी पर लगे पेड़ #farming #poplar #agriculture #popularkikheti #farmerslife #farmerlife",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-19T16:28:22+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "BUh2LMFHOQ0",
+   "title": "पोपलर के 3 साल 7 महीने के पेड़ की तगड़ी ग्रोथ #poplar #पापुलर #landpooling #landprotection #land",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-18T17:17:15+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "tTfdwGMCMcA",
+   "title": "कम दूरी पर पेड़ लगाने से पॉपुलर की ग्रोथ कम हो गई | ढाई साल के पॉपुलर के पेड़",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-16T12:08:37+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "uCwC9gsY-qo",
    "title": "किसान की मेहनत देखते ही बनती है बहुत ही शानदार पौधा गन्ना#gannakisan",
    "channel": "गन्ना किसान",
@@ -334,6 +844,50 @@
    "official": false
   },
   {
+   "id": "BEYNNDruVkc",
+   "title": "पॉपुलर का यह पेड़ कौन सी वेराइटी का है #farming#gannajugaad#agriculture#farmincome#agriculturetoday",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-10T05:17:36+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "zWzp4nmY-5M",
+   "title": "पॉपुलर के पेड़ पहले साल ग्रोथ ना करें तो यह काम जरूर करे | पॉपुलर के पेड़ जल्दी कैसे तैयार करें",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-09T06:12:23+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "bxGdglz-vVE",
+   "title": "पॉपुलर के 3 साल 6 महीने के पेड़ 109 किस्म #farming #poplar #agriculture #popularkikheti",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-08-02T15:38:48+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "Vl2zc5RWCCc",
+   "title": "पॉपुलर के 1 साल 6 महीने के पेड़ की शानदार ग्रंथ 109 वैरायटी #farming #gannaj#poplar #popularkikheti",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-07-26T07:37:49+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "FB9A6ZUblzc",
    "title": "इस गन्ने का पूरे एरिया में तहलका है नई वैरायटी0265#gannakisan",
    "channel": "गन्ना किसान",
@@ -341,6 +895,51 @@
    "published": "2026-07-22T14:53:52+00:00",
    "crops": [
     "sugarcane"
+   ],
+   "official": false
+  },
+  {
+   "id": "WJ3kEqyqdNk",
+   "title": "पोपलर के कम दूरी पर लगे पेड़ और 3 साल मे बढ़िया ग्रोथ",
+   "channel": "fozi farmer",
+   "channelId": "UCAEzT-vyRqaEHyP3GoW5lcw",
+   "published": "2026-07-19T10:04:41+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "C4MLQ-5-OIw",
+   "title": "कम खाद में किसान कैसे लें गन्ने और पॉप्लर की भरपूर फसल | kum khad mein kaise lein poplar ki fasal ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-07-18T12:53:01+00:00",
+   "crops": [
+    "sugarcane",
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "zGzbhMjnckw",
+   "title": "किसान दूसरे और तीसरे साल पॉप्लर की खेती में क्या खाद डालें | Poplar ki kheti mein khaad ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-07-09T09:21:49+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "t47sMD0bu-I",
+   "title": "पॉप्लर की खेती में क्या खाद डालें",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-07-09T08:49:39+00:00",
+   "crops": [
+    "poplar"
    ],
    "official": false
   },
@@ -389,6 +988,50 @@
    "official": false
   },
   {
+   "id": "WYsehlRa9JI",
+   "title": "पॉप्लर की खेती में घास मारने की दवाई कैसे इस्तेमाल करें | Poplar ki kheti mein weedicide ka use",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-04-06T03:34:04+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "p84r9H2MPHg",
+   "title": "मार्च में पॉप्लर की देखभाल और नर्सरी कैसे त्यार करें | Poplar ki nursery kaise tyar karein ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-03-14T02:41:44+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
+   "id": "qaLjBsJuPI0",
+   "title": "क्या गुच्छेदार सरसों की खेती करना फायदेमंद है ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-02-20T16:58:20+00:00",
+   "crops": [
+    "mustard"
+   ],
+   "official": false
+  },
+  {
+   "id": "MoJA5ldQApQ",
+   "title": "पॉप्लर की बुआई कब तक कर सकते हैं | Poplar ki buayi/plantation kab tak kar skte hai ||",
+   "channel": "Khalsa Poplar Nursery",
+   "channelId": "UCcv7eHVvh-d7MvL0SpXftXw",
+   "published": "2026-02-15T09:06:56+00:00",
+   "crops": [
+    "poplar"
+   ],
+   "official": false
+  },
+  {
    "id": "LJYK2jn1aLY",
    "title": "329 ड्रोन द्वारा 22052 हे. क्षेत्रफल पर गन्ने के खेत पेस्टीसाईड का स्प्रे। #farming #agriculture",
    "channel": "UP गन्ना विकास विभाग · UP Cane Department",
@@ -423,7 +1066,7 @@
   },
   {
    "id": "QqQlGRe3s1o",
-   "title": "को.शा. 13235 शीघ्र  पकने वाली अधिक उपज एवं उच्च चीनी परता युक्त गन्ना किस्म।",
+   "title": "को.शा. 13235 शीघ्र पकने वाली अधिक उपज एवं उच्च चीनी परता युक्त गन्ना किस्म।",
    "channel": "UP गन्ना विकास विभाग · UP Cane Department",
    "channelId": "UCEwkr8BAGSaAwmeXo9fJong",
    "published": "2025-07-25T11:54:01+00:00",

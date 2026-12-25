@@ -2,10 +2,11 @@
 // TypeScript that Node can run by itself: no runtime imports.
 import type { Crop } from './model.ts';
 
-export type VideoCrop = Exclude<Crop, 'other'>;
+/** Every crop, and poplar: grown as a crop here, though the crop records do not list it. */
+export type VideoCrop = Exclude<Crop, 'other'> | 'poplar';
 
 /** Sugarcane first: it is the pilot area's main crop. */
-export const VIDEO_CROPS: readonly VideoCrop[] = ['sugarcane', 'wheat', 'paddy', 'maize', 'mustard', 'potato', 'vegetables', 'fodder', 'bajra', 'gram', 'onion', 'soybean', 'cotton'];
+export const VIDEO_CROPS: readonly VideoCrop[] = ['sugarcane', 'wheat', 'paddy', 'maize', 'mustard', 'potato', 'poplar', 'vegetables', 'fodder', 'bajra', 'gram', 'onion', 'soybean', 'cotton'];
 
 export interface Video {
   id: string;
@@ -37,6 +38,8 @@ const KEYWORDS: Record<VideoCrop, string> = {
   onion: 'प्याज प्याज़ onion pyaj pyaz',
   soybean: 'सोयाबीन soybean soyabean soya',
   cotton: 'कपास नरमा cotton kapas',
+  // Not the bare English "popular", which names no tree.
+  poplar: 'पॉपलर पोपलर पॉप्लर पोप्लर पापलर पापुलर पॉपुलर पोपुलर poplar populer',
 };
 
 /** One spelling for comparing: styled letters to plain, chandrabindu to anusvara, no nukta. */
@@ -73,6 +76,9 @@ export function parseRss(xml: string): { id: string; title: string; published: s
   });
 }
 
+/** Sellers put their mobile numbers in titles; the app does not repeat anyone's number. */
+const noNumbers = (title: string) => title.replace(/(?:\+?91[\s-]?)?(?<!\d)[6-9]\d{4}[\s-]?\d{5}(?!\d)/g, '').replace(/\s{2,}/g, ' ').trim();
+
 /**
  * The next feed: earlier videos plus the new ones, because a channel's RSS only lists its latest 15. Only videos that
  * name a crop are kept, newest first, at most `perCrop` for each crop.
@@ -87,7 +93,7 @@ export function mergeVideos(previous: readonly Video[], fetched: readonly Omit<V
       const crops = cropsIn(v.title);
       if (!crops.some((crop) => (count.get(crop) ?? 0) < perCrop)) return [];
       for (const crop of crops) count.set(crop, (count.get(crop) ?? 0) + 1);
-      return [{ id: v.id, title: v.title, channel: v.channel, channelId: v.channelId, published: v.published, crops, official: v.official }];
+      return [{ id: v.id, title: noNumbers(v.title), channel: v.channel, channelId: v.channelId, published: v.published, crops, official: v.official }];
     });
 }
 
