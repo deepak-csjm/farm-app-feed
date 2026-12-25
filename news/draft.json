@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T00:34:50Z",
+ "checkedAt": "2026-12-25T01:17:46Z",
  "items": [
   {
    "id": "sap-2026-27",
@@ -99,8 +99,24 @@
    "lang": "hi",
    "official": true,
    "confirmations": 1,
-   "moreEn": "Days: no rain on 25 and 26 December in the table, then about 4 mm on 27 and 5 mm on 28 and 29 December. Wind 5 to 15 km an hour. The longer outlook for 1 to 7 January is colder than normal days and nights. Keep checking vegetables for insects, mites and diseases and remove weeds.",
-   "moreHi": "दिनवार: तालिका में 25 और 26 दिसंबर को बारिश नहीं, फिर 27 को लगभग 4 मिमी और 28 व 29 को 5 मिमी। हवा 5 से 15 किमी प्रति घंटा। 1 से 7 जनवरी के लिए अनुमान है कि दिन और रात सामान्य से ठंडे रहेंगे। सब्ज़ियों में कीट, माइट और रोग देखते रहें और खरपतवार निकालें।"
+   "moreEn": "Wheat: do not irrigate during the rain days. Mustard: do not spray while it is rainy or windy. Days: no rain on 25 and 26 December in the table, then about 4 mm on 27 and 5 mm on 28 and 29 December. Wind 5 to 15 km an hour. The longer outlook for 1 to 7 January is colder than normal days and nights. Keep checking vegetables for insects, mites and diseases and remove weeds.",
+   "moreHi": "गेहूं: बारिश के दिनों में सिंचाई न करें। सरसों: बारिश या तेज़ हवा में छिड़काव न करें। दिनवार: तालिका में 25 और 26 दिसंबर को बारिश नहीं, फिर 27 को लगभग 4 मिमी और 28 व 29 को 5 मिमी। हवा 5 से 15 किमी प्रति घंटा। 1 से 7 जनवरी के लिए अनुमान है कि दिन और रात सामान्य से ठंडे रहेंगे। सब्ज़ियों में कीट, माइट और रोग देखते रहें और खरपतवार निकालें।"
+  },
+  {
+   "id": "fmd-buffalo-saharanpur-2026-12",
+   "district": "Saharanpur",
+   "date": "2026-12-24",
+   "topic": "farming",
+   "expires": "2027-01-08",
+   "lang": "hi",
+   "en": "Buffaloes: the district weather and farm bulletin advises vaccination against foot and mouth disease. Ask the government veterinary hospital when it is due.",
+   "hi": "भैंस: ज़िले के कृषि मौसम बुलेटिन में खुरपका-मुंहपका रोग से बचाव के लिए टीका लगवाने की सलाह है। कब लगेगा, यह सरकारी पशु अस्पताल से पूछें।",
+   "moreEn": "The same bulletin also says to protect animals from the cold and to keep chicks warm enough.",
+   "moreHi": "इसी बुलेटिन में पशुओं को ठंड से बचाने और चूज़ों को पर्याप्त गर्मी देने की भी सलाह है।",
+   "source": "IMD Gramin Krishi Mausam Sewa (SVPUAT, Meerut)",
+   "url": "https://imdagrimet.gov.in/Services/DistrictBulletin.php?state=Uttar+Pradesh&district=Saharanpur&language=English",
+   "official": true,
+   "confirmations": 1
   },
   {
    "id": "fog-west-up-2026-12-24",
