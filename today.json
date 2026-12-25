@@ -9,7 +9,7 @@
  "items": [
   {
    "id": "sap-2026-27",
-   "district": "Saharanpur",
+   "district": "Uttar Pradesh",
    "date": "2026-12-03",
    "topic": "cane",
    "crops": [
@@ -24,7 +24,7 @@
   },
   {
    "id": "pmfby-rabi-2026-27",
-   "district": "Saharanpur",
+   "district": "Uttar Pradesh",
    "date": "2026-12-24",
    "topic": "scheme",
    "crops": [
@@ -114,7 +114,7 @@
   },
   {
    "id": "fog-west-up-2026-12-24",
-   "district": "Saharanpur",
+   "district": "Uttar Pradesh",
    "date": "2026-12-24",
    "urgent": true,
    "topic": "weather",
@@ -129,7 +129,7 @@
   },
   {
    "id": "potato-blight-fog-2026-12",
-   "district": "Saharanpur",
+   "district": "India",
    "date": "2026-12-20",
    "topic": "farming",
    "crops": [
