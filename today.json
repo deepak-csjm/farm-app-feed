@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:19:00Z",
+ "updated": "2026-12-26T00:35:04Z",
  "message": {
   "id": "2026-12-25-naya-saal",
   "hi": "नए साल की अग्रिम शुभकामनाएँ! सुरक्षित रहें, खुश रहें।",
@@ -111,21 +111,6 @@
    "moreHi": "इसी बुलेटिन में पशुओं को ठंड से बचाने और चूज़ों को पर्याप्त गर्मी देने की भी सलाह है।",
    "source": "IMD Gramin Krishi Mausam Sewa (SVPUAT, Meerut)",
    "url": "https://imdagrimet.gov.in/Services/DistrictBulletin.php?state=Uttar+Pradesh&district=Saharanpur&language=English"
-  },
-  {
-   "id": "fog-west-up-2026-12-24",
-   "district": "Uttar Pradesh",
-   "date": "2026-12-24",
-   "urgent": true,
-   "topic": "weather",
-   "expires": "2026-12-25",
-   "lang": "en",
-   "hi": "पश्चिमी उत्तर प्रदेश में 24 और 25 दिसंबर को बहुत घने कोहरे की चेतावनी (मौसम विभाग, दो समाचार में)। सड़क पर गन्ना ढोते समय धीरे चलें और बत्ती जलाएँ।",
-   "en": "Very dense fog warned for west Uttar Pradesh on 24 and 25 December (weather department, as reported in two places). Go slowly and use lights when hauling cane on roads.",
-   "moreHi": "यह चेतावनी पूरे पश्चिमी उत्तर प्रदेश के लिए है, केवल सहारनपुर के लिए अलग से नहीं। उन्हीं समाचार के अनुसार 26 से 29 दिसंबर के बीच कहीं-कहीं बारिश भी हो सकती है।",
-   "moreEn": "The warning is for all of west Uttar Pradesh, not Saharanpur alone. The same reports say scattered rain is possible from 26 to 29 December.",
-   "source": "The Week (IMD)",
-   "url": "https://www.theweek.in/news/india/2026/12/24/imd-fog-warning-no-relief-for-northeast-delhi-ncr-himachal-cold-day.html"
   },
   {
    "id": "potato-blight-fog-2026-12",
