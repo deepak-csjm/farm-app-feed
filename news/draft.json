@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-29T11:34:48Z",
+ "checkedAt": "2026-12-30T00:35:08Z",
  "items": [
   {
    "id": "sap-2026-27",
@@ -78,29 +78,6 @@
    "lang": "hi",
    "moreEn": "Signs: white spots first on the lower leaves, then raised white blisters under the leaves. Later the stem and flower parts can be affected and the top of the plant can twist, which cuts flowering and pods. Look at your crop often and check as soon as you see early signs. Do not spray before the disease is identified. Once it is confirmed, use only what the KVK or an agriculture expert advises.",
    "moreHi": "पहचान: पहले निचली पत्तियों पर सफ़ेद धब्बे, फिर पत्ती के नीचे उभरे हुए सफ़ेद फफोले। बाद में तना और फूल वाले हिस्से भी प्रभावित हो सकते हैं और पौधे का ऊपरी भाग मुड़ सकता है, जिससे फूल और फली कम बनती हैं। फसल को बार-बार देखें और शुरुआती लक्षण दिखते ही जाँच करें। रोग पहचाने बिना छिड़काव न करें। पक्का होने पर वही दवा डालें जो KVK या कृषि विशेषज्ञ बताएँ।"
-  },
-  {
-   "id": "imd-saharanpur-2026-12-24",
-   "urgent": true,
-   "district": "Saharanpur",
-   "date": "2026-12-24",
-   "topic": "weather",
-   "crops": [
-    "wheat",
-    "mustard",
-    "sugarcane",
-    "potato"
-   ],
-   "en": "Saharanpur weather warning (IMD, issued 24 Dec): light rain with thunderstorms is possible from 26 to 28 December. Avoid working in open fields during thunder and lightning, and avoid spraying pesticides or fertilizer when it is rainy or windy. Highs 21 to 26°C, lows 10 to 15°C.",
-   "hi": "सहारनपुर के लिए मौसम चेतावनी (IMD, 24 दिसंबर): 26 से 28 दिसंबर के बीच बादल गरजने के साथ हल्की बारिश की संभावना है। बादल गरजने और बिजली चमकने के समय खुले खेत में काम न करें, और बारिश या तेज़ हवा में कीटनाशक या खाद का छिड़काव न करें। तापमान: ज़्यादा से ज़्यादा 21 से 26°C, कम से कम 10 से 15°C।",
-   "source": "IMD Gramin Krishi Mausam Sewa (SVPUAT, Meerut)",
-   "url": "https://imdagrimet.gov.in/Services/DistrictBulletin.php?state=Uttar+Pradesh&district=Saharanpur&language=English",
-   "expires": "2026-12-29",
-   "lang": "hi",
-   "official": true,
-   "confirmations": 1,
-   "moreEn": "Wheat: do not irrigate during the rain days. Mustard: do not spray while it is rainy or windy. Days: no rain on 25 and 26 December in the table, then about 4 mm on 27 and 5 mm on 28 and 29 December. Wind 5 to 15 km an hour. The longer outlook for 1 to 7 January is colder than normal days and nights. Keep checking vegetables for insects, mites and diseases and remove weeds.",
-   "moreHi": "गेहूं: बारिश के दिनों में सिंचाई न करें। सरसों: बारिश या तेज़ हवा में छिड़काव न करें। दिनवार: तालिका में 25 और 26 दिसंबर को बारिश नहीं, फिर 27 को लगभग 4 मिमी और 28 व 29 को 5 मिमी। हवा 5 से 15 किमी प्रति घंटा। 1 से 7 जनवरी के लिए अनुमान है कि दिन और रात सामान्य से ठंडे रहेंगे। सब्ज़ियों में कीट, माइट और रोग देखते रहें और खरपतवार निकालें।"
   },
   {
    "id": "fmd-buffalo-saharanpur-2026-12",
